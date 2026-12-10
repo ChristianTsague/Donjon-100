@@ -21,6 +21,8 @@
 - **En public** : erreurs comprises, pas seulement les réussites. C'est là
   qu'on apprend vraiment.
 
+  Au fure et a mesure, vous aller vous rendre compte que certain exercie possede le meme dossier; c'est normal car lorsque je les realisais, je ne me suis pas rendu compte que j'avais mis un tp entier dedier a la thematique du coup j'ai juste continuer dans la docu du precedent
+
 ## ⚔️ L'équipement
    Outil | Rôle |
  |-------|------|

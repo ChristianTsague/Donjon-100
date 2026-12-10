@@ -5,7 +5,7 @@
 > en produisant. Bienvenue dans ma partie.
 > vous retrouverez le catalogue complet des 100 salles juste en haut
 
-![Progression](https://img.shields.io/badge/Donjon-6%2F100_salles_franchies-red)
+![Progression](https://img.shields.io/badge/Donjon-7%2F100_salles_franchies-red)
 ![Focus](https://img.shields.io/badge/Stack-Linux_%7C_R%C3%A9seaux_%7C_Cybers%C3%A9curit%C3%A9-blue)
 
 ---
@@ -35,7 +35,7 @@
  | #  | Salle | Thème | Statut |
  |--- |-------|-------|--------|
  | 01 | [Termux & SSH](TP-01-termux-ssh/) | Téléphone → station technique | ✅ |
- | 02 | Chasseur d'échecs SSH | Détection de bruteforce | 🔲 |
+ | 02 | [Chasseur d'échecs SSH](https://github.com/ChristianTsague/Donjon-100/tree/main/TP-14-durcissement-ssh) | Détection de bruteforce | ✅ |
  | 03 | L'œil du réseau | Wireshark, TCP/IP | 🔲 |
  | 04 | Le mur | pfSense, DMZ | 🔲 |
  | 05 | [Le piège](https://github.com/ChristianTsague/HONEYPOD-SIEM) | Honeypot Cowrie | ✅ |
@@ -182,7 +182,7 @@
 
 ## 📈 Progression
 
-**Salles franchies : 6 / 100**
+**Salles franchies : 7 / 100**
 
 `▓▓░░░░░░░░░░░░░░░░░░░ 6%`
 

@@ -11,7 +11,7 @@ Statut :  ==🟢terminer==
 ## Pre-requit
 
 Bonjour, Bon aprem et Bonsoir a vous bienvenue dans cette nouvelle docu.
-celui-ci parle toujour du protocole SSH et vue que j'ai deja eu a faire une introduction dessus, a expliquer comment sa fonctionne, et comment le metre en place je vous pris si vous ne lavez pas encore fait de lire le fichier nomer [[TERMUX & SSH]] a l'interieur vous verez tout les pre-requit pour pouvoir evoluer normalement 
+celui-ci parle toujour du protocole SSH et vue que j'ai deja eu a faire une introduction dessus, a expliquer comment sa fonctionne, et comment le metre en place je vous pris si vous ne lavez pas encore fait de lire le fichier nomer [TERMUX & SSH](https://github.com/ChristianTsague/Donjon-100/tree/main/TP-01-termux-ssh) a l'interieur vous verez tout les pre-requit pour pouvoir evoluer normalement 
 
 En faisant les tps j'avoue que je voulais evoluer en ordre et parcourir la liste normalement mais dans le feu de l'action je me suis retrouver a faire selon mes humeur du moment; Le durcissement ssh etant la suite logique de la precedente docu, je me suis dit que le mieu serais de poursuivre directement. autre chose j'aurais pus le metre directement dans la meme documentation mais je les deja publier sur #github sa vas me prendre des heure pour encore modifier donc on continue.
 

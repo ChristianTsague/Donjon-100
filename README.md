@@ -5,7 +5,7 @@
 > en produisant. Bienvenue dans ma partie.
 > vous retrouverez le catalogue complet des 100 salles juste en haut
 
-![Progression](https://img.shields.io/badge/Donjon-5%2F100_salles_franchies-red)
+![Progression](https://img.shields.io/badge/Donjon-6%2F100_salles_franchies-red)
 ![Focus](https://img.shields.io/badge/Stack-Linux_%7C_R%C3%A9seaux_%7C_Cybers%C3%A9curit%C3%A9-blue)
 
 ---
@@ -51,7 +51,7 @@
  | 11 | Know Thy Machine | Téléphone → station technique |🔲 |
  | 12 | Cartographe de Poche | Scan de réseau (nmap) | 🔲 |
  | 13 | L'Inventaire | Inventaire des services | 🔲 |
- | 14 | Clés en Main | Durcissement SSH| 🔲 |
+ | 14 | [clés en Main](https://github.com/ChristianTsague/Donjon-100/tree/main/TP-14-durcissement-ssh) | Durcissement SSH| ✅ |
  | 15 | Serveur de Poche| Serveur web local | 🔲|
  | 16 | Col Porter | Transferts de fichiers | 🔲 |
  | 17 | Vigie Distant | Supervision à distance | 🔲 |
@@ -182,9 +182,9 @@
 
 ## 📈 Progression
 
-**Salles franchies : 5 / 100**
+**Salles franchies : 6 / 100**
 
-`▓▓░░░░░░░░░░░░░░░░░░░ 5%`
+`▓▓░░░░░░░░░░░░░░░░░░░ 6%`
 
 ## 📮 Me suivre
 
